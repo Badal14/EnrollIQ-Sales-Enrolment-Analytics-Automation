@@ -1,0 +1,15 @@
+EnrollIQ – Phase 02
+Synthetic Indian EdTech sales dataset; snapshot as of 30 November 2026.
+Requires the five tables from Phase 01 (MySQL 8.0.16+).
+Import
+1. Verify all five tables are empty. Back up any existing data; this script is for a fresh database only.
+2. Open sql/02_data_insertion.sql in MySQL Workbench and execute the entire script once, in the same session. Stop and roll back if any insert fails before commit.
+3. Open and execute sql/02_verify_data.sql.
+4. Compare with validation_summary.txt.
+The script inserts explicit IDs, does not delete existing rows and is not designed for repeated execution. Do not also import the CSVs into the same populated tables.
+Regenerate (optional)
+From this folder, run python -m pip install -r requirements.txt and python python/generate_dataset.py. The seed is fixed; the pinned Faker version provides repeatability. No MySQL connection is required for generation.
+Data
+data/cleaned/ contains the five validated CSVs. data/raw/leads_raw.csv contains 15,075 rows with intentionally inconsistent city/source formatting, extra missing emails and 75 repeated IDs for Phase 03 cleaning. Do not load it directly. Missing optional contacts are legitimate. The raw cleaning exercise cannot recover emails not present in the raw file.
+
+All data is fictional. Names may coincidentally match real people. Emails use example.com and phones are non-dialable placeholders; do not use for outreach. The CSV phone column should be imported as text to preserve leading zeros. Monthly targets assume all 30 staff were employed by January 2025. Payment totals are cumulative as of the snapshot, not dated transactions; booked revenue is not accounting-recognized revenue. The data does not contain historical stage transitions or individual follow-up logs. Python assertions validated the dataset; a live MySQL import was not performed in this environment.

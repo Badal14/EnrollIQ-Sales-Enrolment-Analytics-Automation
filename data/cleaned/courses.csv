@@ -1,0 +1,9 @@
+course_id,course_name,duration_months,course_fee,learning_mode
+1,Data Analytics,6,45000,Hybrid
+2,Data Science,8,75000,Online
+3,AI & Machine Learning,9,95000,Hybrid
+4,Full Stack Development,6,60000,Hybrid
+5,Digital Marketing,4,35000,Online
+6,Banking & Finance,6,55000,Offline
+7,Business Analytics,6,50000,Online
+8,Cloud Computing,6,65000,Hybrid

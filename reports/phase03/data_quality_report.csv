@@ -1,0 +1,13 @@
+column,missing_before,missing_after,missing_after_pct
+lead_id,0,0,0.0
+student_name,0,0,0.0
+email,632,631,4.21
+phone,376,374,2.49
+city,0,0,0.0
+lead_source,0,0,0.0
+course_id,0,0,0.0
+counsellor_id,0,0,0.0
+lead_date,0,0,0.0
+lead_status,0,0,0.0
+last_contact_date,1513,1500,10.0
+next_followup_date,5276,5250,35.0

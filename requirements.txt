@@ -1,0 +1,5 @@
+Faker==40.69.0
+pandas
+numpy
+matplotlib
+seaborn

@@ -1,0 +1,13 @@
+check,passed
+Required fields present,True
+Unique lead IDs,True
+Valid statuses,True
+Valid course IDs,True
+Valid counsellor IDs,True
+Lead dates in dataset period,True
+Valid contact dates,True
+Valid follow-up dates,True
+Enrolled leads match enrolments,True
+Unique enrolment lead IDs,True
+Counsellor active on lead date,True
+Enrolment dates valid,True
